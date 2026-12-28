@@ -4,7 +4,7 @@
       sliced clean by the blade slash)
      ══════════════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <img src="assets/anime-hero.jpg" width="100%" alt="Anime samurai hand gripping a katana with molten red lava flowing inside the blade, pink cherry blossoms sliced by the slash" />
+  <img src="assets/anime-hero.webp" width="100%" alt="Animated anime samurai hand gripping a katana with molten red lava pulsing inside the blade, embers rising and pink cherry blossoms falling through the slash" />
 </div>
 
 <!-- ══════════════════════════ TYPING LOOP ══════════════════════════ -->
@@ -175,5 +175,5 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
 
 <!-- ══════════════════════════ FOOTER ══════════════════════════ -->
 <div align="center">
-  <img src="assets/anime-footer.jpg" width="100%" alt="Anime katana with molten lava core among pink cherry blossoms — Crafted with precision, Nouman Patel" />
+  <img src="assets/anime-footer.webp" width="100%" alt="Animated anime katana with a molten lava core among drifting pink cherry blossoms and rising embers — Crafted with precision, Nouman Patel" />
 </div>
