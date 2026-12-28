@@ -1,10 +1,10 @@
 <!-- ══════════════════════════════════════════════════════════════════════
-     SAMURAI · CRIMSON LAVA  —  custom hand-drawn animated SVG banner
-     (katana with molten lava core · samurai hand · cherry blossoms cut
-      by the blade slash)
+     SAMURAI · CRIMSON LAVA  —  anime key-visual banner
+     (katana with a molten lava core · samurai hand · pink cherry blossoms
+      sliced clean by the blade slash)
      ══════════════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <img src="assets/samurai-hero.svg" width="100%" alt="Samurai hand gripping a katana with a molten lava core, pink cherry blossoms sliced by the blade" />
+  <img src="assets/anime-hero.jpg" width="100%" alt="Anime samurai hand gripping a katana with molten red lava flowing inside the blade, pink cherry blossoms sliced by the slash" />
 </div>
 
 <!-- ══════════════════════════ TYPING LOOP ══════════════════════════ -->
@@ -175,5 +175,5 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
 
 <!-- ══════════════════════════ FOOTER ══════════════════════════ -->
 <div align="center">
-  <img src="assets/samurai-footer.svg" width="100%" alt="Crafted with precision — Nouman Patel" />
+  <img src="assets/anime-footer.jpg" width="100%" alt="Anime katana with molten lava core among pink cherry blossoms — Crafted with precision, Nouman Patel" />
 </div>
