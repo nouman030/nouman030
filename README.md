@@ -1,17 +1,18 @@
+<!-- ==================== SAMURAI CRIMSON LAVA HEADER (SVG) ==================== -->
 <div align="center">
-  <img src="./assets/samurai-banner.svg" alt="Nouman Patel — Samurai Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070a,40:4a0410,75:b80f28,100:ff2a4b&height=230&section=header&text=NOUMAN%20PATEL&fontSize=56&fontColor=f8fafc&fontAlignY=38&animation=twinkling&desc=%E2%9A%94%EF%B8%8F%20Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Engineer%20%F0%9F%8C%B8&descAlignY=58&descSize=18&descColor=ffb7c5" width="100%" alt="Nouman Patel Samurai Header" />
 </div>
 
-<br/>
-
+<!-- ==================== ANIMATED TYPING LOOP (SVG) ==================== -->
 <div align="center">
   <a href="https://github.com/nouman030">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=FFB7C5&center=true&vCenter=true&width=760&lines=%E2%9A%94%EF%B8%8F+Full-Stack+Web+Developer+%E2%80%A2+Next.js%2C+React%2C+Node.js;%F0%9F%A7%A0+AI+%26+ML+Engineer+%E2%80%A2+Python%2C+Deep+Learning+%26+GenAI;%F0%9F%8C%B8+Shipping+Production+SaaS+%26+Intelligent+Web+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=900&color=FFB7C5&center=true&vCenter=true&width=780&lines=%E2%9A%94%EF%B8%8F+WAY+OF+THE+CODE+%E2%80%A2+BUSHIDO+ENGINEER;%F0%9F%8C%B8+Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Prisma;%F0%9F%8C%8B+Python+%E2%80%A2+Deep+Learning+%E2%80%A2+Generative+AI+%E2%80%A2+ML+Pipelines;%F0%9F%94%A5+Shipping+Production+SaaS+%26+Intelligent+Web+Systems" alt="Animated Typing Loop" />
   </a>
 </div>
 
 <br/>
 
+<!-- ==================== SOCIAL BADGES (SVG) ==================== -->
 <div align="center">
   <a href="https://linkedin.com/in/nouman030"><img src="https://img.shields.io/badge/LinkedIn-0D0D11?style=for-the-badge&logo=linkedin&logoColor=FF2A4B" alt="LinkedIn"/></a>
   <a href="https://kaggle.com/nouman030"><img src="https://img.shields.io/badge/Kaggle-0D0D11?style=for-the-badge&logo=kaggle&logoColor=FFB7C5" alt="Kaggle"/></a>
@@ -22,19 +23,19 @@
 
 <br/>
 
-<img src="./assets/katana-divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
 
 ### ⚔️ About Me
 
-I architect and deploy production-ready **full-stack applications** and **AI-integrated web systems**—owning the full lifecycle from database schema and API architecture to smooth, high-performance UI.
+I architect and deploy production-ready **full-stack applications** and **AI-integrated web systems**—owning the full lifecycle from database schema and API architecture to fast, responsive UI.
 
 - 🎓 Pursuing **MCA in AI & Machine Learning** at Parul University (2025–2027) | **BCA Graduate** (VNSGU, 7.8 CGPA)
-- 🔥 Currently focused on **Deep Learning, Generative AI, Neural Networks**, and scalable **Next.js / TypeScript** SaaS architecture
+- 🔥 Currently forging projects in **Deep Learning, Generative AI, Neural Networks**, and scalable **Next.js / TypeScript** SaaS
 - 🚀 Shipped live multi-tenant SaaS products and AI chat platforms end-to-end
-- 📍 Based in **Gujarat, India** — open to Full-Stack, Frontend (React/Next.js), and AI/ML opportunities
+- 📍 Based in **Gujarat, India** — open to Full-Stack, Frontend (React/Next.js), and AI/ML roles
 - 💬 Ask me about **Next.js, React, Node.js, Prisma, Python, or AI integrations**
 
-<img src="./assets/katana-divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
 
 ### 🌋 Featured Forged Works
 
@@ -42,7 +43,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
   <tr>
     <td width="50%" valign="top">
       <h3>🔥 <a href="https://github.com/nouman030">SuperGpt — AI Chat Platform</a></h3>
-      <p>Full-stack AI chat and image generation platform powered by <b>GPT-4.1 Mini</b> and <b>Google Imagen 4.0 Ultra</b> via Bytez API. Features JWT authentication, persistent MongoDB chat history, community showcase, dark/light UI, and real-time credit tracking.</p>
+      <p>Full-stack AI chat and image generation platform powered by <b>GPT-4.1 Mini</b> and <b>Google Imagen 4.0 Ultra</b> via Bytez API. Features JWT auth, persistent MongoDB chat history, community showcase, dark/light UI, and real-time credit tracking.</p>
       <p>
         <img src="https://img.shields.io/badge/React-0D0D11?style=flat-square&logo=react&logoColor=FF2A4B"/>
         <img src="https://img.shields.io/badge/Node.js-0D0D11?style=flat-square&logo=node.js&logoColor=FFB7C5"/>
@@ -52,7 +53,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
     </td>
     <td width="50%" valign="top">
       <h3>🏯 <a href="https://github.com/nouman030/nrs-studio">NRS Studio — SaaS Website Builder</a></h3>
-      <p>Multi-tenant SaaS platform with a zero-code drag-and-drop website editor, role-based access control (RBAC), Kanban workflow boards, and automated <b>Razorpay</b> subscription billing—driving higher engagement and faster turnaround.</p>
+      <p>Multi-tenant SaaS platform with a zero-code drag-and-drop website editor, role-based access control (RBAC), Kanban workflow boards, and automated <b>Razorpay</b> subscription billing.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-0D0D11?style=flat-square&logo=nextdotjs&logoColor=FFFFFF"/>
         <img src="https://img.shields.io/badge/TypeScript-0D0D11?style=flat-square&logo=typescript&logoColor=FF2A4B"/>
@@ -64,7 +65,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/nouman030">ML &amp; AI Engineering Notebook</a></h3>
-      <p>End-to-end machine learning pipeline repository implementing <b>7+ core algorithms</b> (Regression, SVM, KNN, Decision Trees, Random Forest, Naive Bayes, K-Means) with full preprocessing, feature encoding, scaling, and regularization.</p>
+      <p>End-to-end machine learning pipeline repository implementing <b>7+ core algorithms</b> (Regression, SVM, KNN, Decision Trees, Random Forest, Naive Bayes, K-Means) with full preprocessing, encoding, scaling, and regularization.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-0D0D11?style=flat-square&logo=python&logoColor=FF2A4B"/>
         <img src="https://img.shields.io/badge/Scikit--Learn-0D0D11?style=flat-square&logo=scikitlearn&logoColor=FFB7C5"/>
@@ -74,7 +75,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
     </td>
     <td width="50%" valign="top">
       <h3>🍜 <a href="https://github.com/nouman030/Food-Web-System">QuickBite — Food Ordering System</a></h3>
-      <p>Full-stack food ordering web application engineered with a normalized MySQL relational schema, live AJAX cart interactions, and an admin management dashboard for real-time order and payment workflows.</p>
+      <p>Full-stack food ordering web application built with a normalized MySQL relational schema, live AJAX cart interactions, and an admin management dashboard for real-time order and payment workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/PHP-0D0D11?style=flat-square&logo=php&logoColor=FF2A4B"/>
         <img src="https://img.shields.io/badge/MySQL-0D0D11?style=flat-square&logo=mysql&logoColor=FFB7C5"/>
@@ -85,7 +86,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
   </tr>
 </table>
 
-<img src="./assets/katana-divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
 
 ### 🗡️ Technical Arsenal
 
@@ -122,7 +123,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
 ![NumPy](https://img.shields.io/badge/NumPy-0D0D11?style=for-the-badge&logo=numpy&logoColor=FF2A4B)
 ![Flask](https://img.shields.io/badge/Flask-0D0D11?style=for-the-badge&logo=flask&logoColor=FFFFFF)
 
-**Cloud, Payments & Dev Tools**
+**Cloud, Payments & Tools**
 
 ![Git](https://img.shields.io/badge/Git-0D0D11?style=for-the-badge&logo=git&logoColor=FF2A4B)
 ![Vercel](https://img.shields.io/badge/Vercel-0D0D11?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
@@ -134,7 +135,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
 
 </div>
 
-<img src="./assets/katana-divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
 
 ### 📊 Battle Record & Activity
 
@@ -157,6 +158,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
 
 <br/>
 
+<!-- ==================== ANIMATED LAVA FOOTER (SVG) ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d11,50:6b0515,100:dc143c&height=110&section=footer&text=Crafted%20with%20Precision%20%E2%80%A2%20Nouman%20Patel&fontSize=16&fontColor=ffb7c5&fontAlignY=72" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d11,50:6b0515,100:dc143c&height=110&section=footer&text=Crafted%20with%20Precision%20%E2%80%A2%20Nouman%20Patel&fontSize=16&fontColor=ffb7c5&fontAlignY=72" width="100%" alt="Footer" />
 </div>
