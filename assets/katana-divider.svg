@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 46" width="1200" height="46" role="img" aria-label="Katana slash divider">
+  <defs>
+    <linearGradient id="lineL" gradientUnits="userSpaceOnUse" x1="0" y1="23" x2="548" y2="23">
+      <stop offset="0"    stop-color="#ff2a4b" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#ff2a4b" stop-opacity="0.9"/>
+      <stop offset="1"    stop-color="#ff6d8a"/>
+    </linearGradient>
+    <linearGradient id="lineR" gradientUnits="userSpaceOnUse" x1="652" y1="23" x2="1200" y2="23">
+      <stop offset="0"    stop-color="#ff6d8a"/>
+      <stop offset="0.65" stop-color="#ff2a4b" stop-opacity="0.9"/>
+      <stop offset="1"    stop-color="#ff2a4b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lavaChip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0"   stop-color="#ff5a1f"/>
+      <stop offset="0.5" stop-color="#ffd166"/>
+      <stop offset="1"   stop-color="#ff1e3c"/>
+    </linearGradient>
+    <filter id="chipGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff2a4b" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ff2a4b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <line x1="0"   y1="23" x2="548" y2="23" stroke="url(#lineL)" stroke-width="4" stroke-linecap="round"/>
+  <line x1="652" y1="23" x2="1200" y2="23" stroke="url(#lineR)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- cross-slash blades -->
+  <g stroke-linecap="round" filter="url(#chipGlow)">
+    <line x1="560" y1="33" x2="640" y2="13" stroke="#ff2a4b" stroke-width="2.4"/>
+    <line x1="560" y1="13" x2="640" y2="33" stroke="#ffb7c5" stroke-width="1.6"/>
+  </g>
+  <circle cx="600" cy="23" r="22" fill="url(#coreGlow)"/>
+  <circle cx="600" cy="23" r="4.5" fill="#fff"/>
+  <path d="M600,6 L604,19 L617,23 L604,27 L600,40 L596,27 L583,23 L596,19 Z" fill="url(#lavaChip)">
+    <animateTransform attributeName="transform" type="rotate" values="0 600 23;360 600 23" dur="12s" repeatCount="indefinite"/>
+  </path>
+</svg>
