@@ -1,29 +1,162 @@
-<h1 align="center">Hi 👋, I'm Nouman Patel</h1>
-<h3 align="center">Full-Stack Web Developer with solid experience in JS/TS , NEXT.js, React, Node.js, Express, MongoDB, and SQL. Practical in building clean, responsive, and performance-optimized web applications. Currently learning AI/ML with focus on Python, data handling, and basic model implementation. Quick learner, problem solver, and comfortable working across the full development cycle. Looking to combine web development skills with AI to build smarter and efficient digital solutions.</h3>
+<div align="center">
+  <img src="./assets/samurai-banner.svg" alt="Nouman Patel — Samurai Banner" width="100%" />
+</div>
 
-- 🌱 I’m currently learning **DEEP learning**
+<br/>
 
-- 👨‍💻 All of my projects are available at [---------](---------)
+<div align="center">
+  <a href="https://github.com/nouman030">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=FFB7C5&center=true&vCenter=true&width=760&lines=%E2%9A%94%EF%B8%8F+Full-Stack+Web+Developer+%E2%80%A2+Next.js%2C+React%2C+Node.js;%F0%9F%A7%A0+AI+%26+ML+Engineer+%E2%80%A2+Python%2C+Deep+Learning+%26+GenAI;%F0%9F%8C%B8+Shipping+Production+SaaS+%26+Intelligent+Web+Systems" alt="Typing SVG" />
+  </a>
+</div>
 
-- 💬 Ask me about **react , next.js , nodejs,express,prisma, ect...**
+<br/>
 
-- 📫 How to reach me **noumanpatel030@gmail.com**
+<div align="center">
+  <a href="https://linkedin.com/in/nouman030"><img src="https://img.shields.io/badge/LinkedIn-0D0D11?style=for-the-badge&logo=linkedin&logoColor=FF2A4B" alt="LinkedIn"/></a>
+  <a href="https://kaggle.com/nouman030"><img src="https://img.shields.io/badge/Kaggle-0D0D11?style=for-the-badge&logo=kaggle&logoColor=FFB7C5" alt="Kaggle"/></a>
+  <a href="https://twitter.com/nouman030"><img src="https://img.shields.io/badge/X_/_Twitter-0D0D11?style=for-the-badge&logo=x&logoColor=FF2A4B" alt="Twitter"/></a>
+  <a href="https://instagram.com/nouman_030"><img src="https://img.shields.io/badge/Instagram-0D0D11?style=for-the-badge&logo=instagram&logoColor=FFB7C5" alt="Instagram"/></a>
+  <a href="mailto:noumanpatel030@gmail.com"><img src="https://img.shields.io/badge/Email_Me-DC143C?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
+</div>
 
-- 📄 Know about my experiences [---------](---------)
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/nouman030" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nouman030" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/nouman030" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nouman030" height="30" width="40" /></a>
-<a href="https://kaggle.com/nouman030" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="nouman030" height="30" width="40" /></a>
-<a href="https://instagram.com/nouman_030" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nouman_030" height="30" width="40" /></a>
-</p>
+<img src="./assets/katana-divider.svg" width="100%" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### ⚔️ About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nouman030&show_icons=true&locale=en&layout=compact" alt="nouman030" /></p>
+I architect and deploy production-ready **full-stack applications** and **AI-integrated web systems**—owning the full lifecycle from database schema and API architecture to smooth, high-performance UI.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nouman030&show_icons=true&locale=en" alt="nouman030" /></p>
+- 🎓 Pursuing **MCA in AI & Machine Learning** at Parul University (2025–2027) | **BCA Graduate** (VNSGU, 7.8 CGPA)
+- 🔥 Currently focused on **Deep Learning, Generative AI, Neural Networks**, and scalable **Next.js / TypeScript** SaaS architecture
+- 🚀 Shipped live multi-tenant SaaS products and AI chat platforms end-to-end
+- 📍 Based in **Gujarat, India** — open to Full-Stack, Frontend (React/Next.js), and AI/ML opportunities
+- 💬 Ask me about **Next.js, React, Node.js, Prisma, Python, or AI integrations**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nouman030&" alt="nouman030" /></p>
+<img src="./assets/katana-divider.svg" width="100%" />
+
+### 🌋 Featured Forged Works
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔥 <a href="https://github.com/nouman030">SuperGpt — AI Chat Platform</a></h3>
+      <p>Full-stack AI chat and image generation platform powered by <b>GPT-4.1 Mini</b> and <b>Google Imagen 4.0 Ultra</b> via Bytez API. Features JWT authentication, persistent MongoDB chat history, community showcase, dark/light UI, and real-time credit tracking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-0D0D11?style=flat-square&logo=react&logoColor=FF2A4B"/>
+        <img src="https://img.shields.io/badge/Node.js-0D0D11?style=flat-square&logo=node.js&logoColor=FFB7C5"/>
+        <img src="https://img.shields.io/badge/MongoDB-0D0D11?style=flat-square&logo=mongodb&logoColor=FF2A4B"/>
+        <img src="https://img.shields.io/badge/Tailwind-0D0D11?style=flat-square&logo=tailwindcss&logoColor=FFB7C5"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏯 <a href="https://github.com/nouman030/nrs-studio">NRS Studio — SaaS Website Builder</a></h3>
+      <p>Multi-tenant SaaS platform with a zero-code drag-and-drop website editor, role-based access control (RBAC), Kanban workflow boards, and automated <b>Razorpay</b> subscription billing—driving higher engagement and faster turnaround.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-0D0D11?style=flat-square&logo=nextdotjs&logoColor=FFFFFF"/>
+        <img src="https://img.shields.io/badge/TypeScript-0D0D11?style=flat-square&logo=typescript&logoColor=FF2A4B"/>
+        <img src="https://img.shields.io/badge/Prisma-0D0D11?style=flat-square&logo=prisma&logoColor=FFB7C5"/>
+        <img src="https://img.shields.io/badge/MySQL-0D0D11?style=flat-square&logo=mysql&logoColor=FF2A4B"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/nouman030">ML &amp; AI Engineering Notebook</a></h3>
+      <p>End-to-end machine learning pipeline repository implementing <b>7+ core algorithms</b> (Regression, SVM, KNN, Decision Trees, Random Forest, Naive Bayes, K-Means) with full preprocessing, feature encoding, scaling, and regularization.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-0D0D11?style=flat-square&logo=python&logoColor=FF2A4B"/>
+        <img src="https://img.shields.io/badge/Scikit--Learn-0D0D11?style=flat-square&logo=scikitlearn&logoColor=FFB7C5"/>
+        <img src="https://img.shields.io/badge/Pandas-0D0D11?style=flat-square&logo=pandas&logoColor=FF2A4B"/>
+        <img src="https://img.shields.io/badge/NumPy-0D0D11?style=flat-square&logo=numpy&logoColor=FFB7C5"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍜 <a href="https://github.com/nouman030/Food-Web-System">QuickBite — Food Ordering System</a></h3>
+      <p>Full-stack food ordering web application engineered with a normalized MySQL relational schema, live AJAX cart interactions, and an admin management dashboard for real-time order and payment workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-0D0D11?style=flat-square&logo=php&logoColor=FF2A4B"/>
+        <img src="https://img.shields.io/badge/MySQL-0D0D11?style=flat-square&logo=mysql&logoColor=FFB7C5"/>
+        <img src="https://img.shields.io/badge/JavaScript-0D0D11?style=flat-square&logo=javascript&logoColor=FF2A4B"/>
+        <img src="https://img.shields.io/badge/HTML5_%26_CSS3-0D0D11?style=flat-square&logo=html5&logoColor=FFB7C5"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<img src="./assets/katana-divider.svg" width="100%" />
+
+### 🗡️ Technical Arsenal
+
+<div align="center">
+
+**Frontend & Motion**
+
+![Next.js](https://img.shields.io/badge/Next.js-0D0D11?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React-0D0D11?style=for-the-badge&logo=react&logoColor=FF2A4B)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D0D11?style=for-the-badge&logo=typescript&logoColor=FFB7C5)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0D11?style=for-the-badge&logo=javascript&logoColor=FF2A4B)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D0D11?style=for-the-badge&logo=tailwindcss&logoColor=FFB7C5)
+![HTML5](https://img.shields.io/badge/HTML5-0D0D11?style=for-the-badge&logo=html5&logoColor=FF2A4B)
+![CSS3](https://img.shields.io/badge/CSS3-0D0D11?style=for-the-badge&logo=css3&logoColor=FFB7C5)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-0D0D11?style=for-the-badge&logo=node.js&logoColor=FF2A4B)
+![Express.js](https://img.shields.io/badge/Express.js-0D0D11?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![Prisma](https://img.shields.io/badge/Prisma-0D0D11?style=for-the-badge&logo=prisma&logoColor=FFB7C5)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D0D11?style=for-the-badge&logo=mongodb&logoColor=FF2A4B)
+![MySQL](https://img.shields.io/badge/MySQL-0D0D11?style=for-the-badge&logo=mysql&logoColor=FFB7C5)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D0D11?style=for-the-badge&logo=postgresql&logoColor=FF2A4B)
+![PHP](https://img.shields.io/badge/PHP-0D0D11?style=for-the-badge&logo=php&logoColor=FFB7C5)
+
+**AI, Machine Learning & Data**
+
+![Python](https://img.shields.io/badge/Python-0D0D11?style=for-the-badge&logo=python&logoColor=FF2A4B)
+![PyTorch](https://img.shields.io/badge/PyTorch-0D0D11?style=for-the-badge&logo=pytorch&logoColor=FFB7C5)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0D0D11?style=for-the-badge&logo=tensorflow&logoColor=FF2A4B)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0D0D11?style=for-the-badge&logo=scikitlearn&logoColor=FFB7C5)
+![OpenCV](https://img.shields.io/badge/OpenCV-0D0D11?style=for-the-badge&logo=opencv&logoColor=FF2A4B)
+![Pandas](https://img.shields.io/badge/Pandas-0D0D11?style=for-the-badge&logo=pandas&logoColor=FFB7C5)
+![NumPy](https://img.shields.io/badge/NumPy-0D0D11?style=for-the-badge&logo=numpy&logoColor=FF2A4B)
+![Flask](https://img.shields.io/badge/Flask-0D0D11?style=for-the-badge&logo=flask&logoColor=FFFFFF)
+
+**Cloud, Payments & Dev Tools**
+
+![Git](https://img.shields.io/badge/Git-0D0D11?style=for-the-badge&logo=git&logoColor=FF2A4B)
+![Vercel](https://img.shields.io/badge/Vercel-0D0D11?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
+![Firebase](https://img.shields.io/badge/Firebase-0D0D11?style=for-the-badge&logo=firebase&logoColor=FFB7C5)
+![Razorpay](https://img.shields.io/badge/Razorpay-0D0D11?style=for-the-badge&logo=razorpay&logoColor=FF2A4B)
+![Stripe](https://img.shields.io/badge/Stripe-0D0D11?style=for-the-badge&logo=stripe&logoColor=FFB7C5)
+![Postman](https://img.shields.io/badge/Postman-0D0D11?style=for-the-badge&logo=postman&logoColor=FF2A4B)
+![Figma](https://img.shields.io/badge/Figma-0D0D11?style=for-the-badge&logo=figma&logoColor=FFB7C5)
+
+</div>
+
+<img src="./assets/katana-divider.svg" width="100%" />
+
+### 📊 Battle Record & Activity
+
+<div align="center">
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=nouman030&show_icons=true&hide_border=false&bg_color=0d0d11&title_color=ff2a4b&icon_color=ffb7c5&text_color=e6edf3&border_color=dc143c&rank_icon=github" alt="Nouman GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nouman030&layout=compact&hide_border=false&bg_color=0d0d11&title_color=ff2a4b&text_color=e6edf3&border_color=dc143c" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=nouman030&background=0D0D11&border=DC143C&stroke=221016&ring=FF2A4B&fire=FF4500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFB7C5&sideLabels=FFB7C5&dates=94A3B8" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nouman030&bg_color=0d0d11&color=ffb7c5&line=dc143c&point=ff4500&area=true&area_color=dc143c&hide_border=false&custom_title=Contribution%20Pulse" alt="Activity Graph" width="96%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d11,50:6b0515,100:dc143c&height=110&section=footer&text=Crafted%20with%20Precision%20%E2%80%A2%20Nouman%20Patel&fontSize=16&fontColor=ffb7c5&fontAlignY=72" width="100%" />
+</div>
