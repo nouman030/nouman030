@@ -1,18 +1,22 @@
-<!-- ==================== SAMURAI CRIMSON LAVA HEADER (SVG) ==================== -->
+<!-- ══════════════════════════════════════════════════════════════════════
+     SAMURAI · CRIMSON LAVA  —  custom hand-drawn animated SVG banner
+     (katana with molten lava core · samurai hand · cherry blossoms cut
+      by the blade slash)
+     ══════════════════════════════════════════════════════════════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07070a,40:4a0410,75:b80f28,100:ff2a4b&height=230&section=header&text=NOUMAN%20PATEL&fontSize=56&fontColor=f8fafc&fontAlignY=38&animation=twinkling&desc=%E2%9A%94%EF%B8%8F%20Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20ML%20Engineer%20%F0%9F%8C%B8&descAlignY=58&descSize=18&descColor=ffb7c5" width="100%" alt="Nouman Patel Samurai Header" />
+  <img src="assets/samurai-hero.svg" width="100%" alt="Samurai hand gripping a katana with a molten lava core, pink cherry blossoms sliced by the blade" />
 </div>
 
-<!-- ==================== ANIMATED TYPING LOOP (SVG) ==================== -->
+<!-- ══════════════════════════ TYPING LOOP ══════════════════════════ -->
 <div align="center">
   <a href="https://github.com/nouman030">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=900&color=FFB7C5&center=true&vCenter=true&width=780&lines=%E2%9A%94%EF%B8%8F+WAY+OF+THE+CODE+%E2%80%A2+BUSHIDO+ENGINEER;%F0%9F%8C%B8+Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Prisma;%F0%9F%8C%8B+Python+%E2%80%A2+Deep+Learning+%E2%80%A2+Generative+AI+%E2%80%A2+ML+Pipelines;%F0%9F%94%A5+Shipping+Production+SaaS+%26+Intelligent+Web+Systems" alt="Animated Typing Loop" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=900&color=FFB7C5&center=true&vCenter=true&width=780&lines=%E2%9A%94%EF%B8%8F+WAY+OF+THE+CODE+%E2%80%A2+BUSHIDO+ENGINEER;%F0%9F%8C%B8+Next.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Prisma;%F0%9F%8C%8B+Python+%E2%80%A2+Deep+Learning+%E2%80%A2+Generative+AI+%E2%80%A2+ML+Pipelines;%F0%9F%94%A5+Shipping+Production+SaaS+%26+Intelligent+Web+Systems" alt="Animated typing loop" />
   </a>
 </div>
 
 <br/>
 
-<!-- ==================== SOCIAL BADGES (SVG) ==================== -->
+<!-- ══════════════════════════ SOCIAL BADGES ══════════════════════════ -->
 <div align="center">
   <a href="https://linkedin.com/in/nouman030"><img src="https://img.shields.io/badge/LinkedIn-0D0D11?style=for-the-badge&logo=linkedin&logoColor=FF2A4B" alt="LinkedIn"/></a>
   <a href="https://kaggle.com/nouman030"><img src="https://img.shields.io/badge/Kaggle-0D0D11?style=for-the-badge&logo=kaggle&logoColor=FFB7C5" alt="Kaggle"/></a>
@@ -21,21 +25,32 @@
   <a href="mailto:noumanpatel030@gmail.com"><img src="https://img.shields.io/badge/Email_Me-DC143C?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
+<img src="assets/katana-divider.svg" width="100%" alt="" />
 
 ### ⚔️ About Me
 
-I architect and deploy production-ready **full-stack applications** and **AI-integrated web systems**—owning the full lifecycle from database schema and API architecture to fast, responsive UI.
+I architect and deploy production-ready **full-stack applications** and **AI-integrated web systems** — owning the full lifecycle from database schema and API architecture to fast, responsive UI.
 
-- 🎓 Pursuing **MCA in AI & Machine Learning** at Parul University (2025–2027) | **BCA Graduate** (VNSGU, 7.8 CGPA)
+- 🎓 Pursuing **MCA in AI & Machine Learning** at Parul University (2025–2027) · **BCA Graduate** (VNSGU, 7.8 CGPA)
 - 🔥 Currently forging projects in **Deep Learning, Generative AI, Neural Networks**, and scalable **Next.js / TypeScript** SaaS
 - 🚀 Shipped live multi-tenant SaaS products and AI chat platforms end-to-end
 - 📍 Based in **Gujarat, India** — open to Full-Stack, Frontend (React/Next.js), and AI/ML roles
 - 💬 Ask me about **Next.js, React, Node.js, Prisma, Python, or AI integrations**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
+<img src="assets/katana-divider.svg" width="100%" alt="" />
+
+### 🎋 Bushido Principles
+
+> The blade is only as sharp as the discipline behind it.
+
+| Principle | How I engineer |
+| :-- | :-- |
+| **Gi · 義** — Integrity | Clean, honest code and clear commit history over shortcuts. |
+| **Yū · 勇** — Courage | Ship to production, measure, and iterate in the open. |
+| **Rei · 礼** — Respect | Maintainable, documented systems that respect the next developer. |
+| **Jin · 仁** — Compassion | Build for real users — accessible, fast, and dependable. |
+
+<img src="assets/katana-divider.svg" width="100%" alt="" />
 
 ### 🌋 Featured Forged Works
 
@@ -43,7 +58,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
   <tr>
     <td width="50%" valign="top">
       <h3>🔥 <a href="https://github.com/nouman030">SuperGpt — AI Chat Platform</a></h3>
-      <p>Full-stack AI chat and image generation platform powered by <b>GPT-4.1 Mini</b> and <b>Google Imagen 4.0 Ultra</b> via Bytez API. Features JWT auth, persistent MongoDB chat history, community showcase, dark/light UI, and real-time credit tracking.</p>
+      <p>Full-stack AI chat and image generation platform powered by <b>GPT-4.1 Mini</b> and <b>Google Imagen 4.0 Ultra</b> via the Bytez API. JWT auth, persistent MongoDB chat history, community showcase, dark/light UI, and real-time credit tracking.</p>
       <p>
         <img src="https://img.shields.io/badge/React-0D0D11?style=flat-square&logo=react&logoColor=FF2A4B"/>
         <img src="https://img.shields.io/badge/Node.js-0D0D11?style=flat-square&logo=node.js&logoColor=FFB7C5"/>
@@ -75,7 +90,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
     </td>
     <td width="50%" valign="top">
       <h3>🍜 <a href="https://github.com/nouman030/Food-Web-System">QuickBite — Food Ordering System</a></h3>
-      <p>Full-stack food ordering web application built with a normalized MySQL relational schema, live AJAX cart interactions, and an admin management dashboard for real-time order and payment workflows.</p>
+      <p>Full-stack food ordering web application built on a normalized MySQL relational schema, with live AJAX cart interactions and an admin dashboard for real-time order and payment workflows.</p>
       <p>
         <img src="https://img.shields.io/badge/PHP-0D0D11?style=flat-square&logo=php&logoColor=FF2A4B"/>
         <img src="https://img.shields.io/badge/MySQL-0D0D11?style=flat-square&logo=mysql&logoColor=FFB7C5"/>
@@ -86,7 +101,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
+<img src="assets/katana-divider.svg" width="100%" alt="" />
 
 ### 🗡️ Technical Arsenal
 
@@ -135,7 +150,7 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d11,25:6b0515,50:ff2a4b,75:6b0515,100:0d0d11&height=3" width="100%" />
+<img src="assets/katana-divider.svg" width="100%" alt="" />
 
 ### 📊 Battle Record & Activity
 
@@ -156,9 +171,9 @@ I architect and deploy production-ready **full-stack applications** and **AI-int
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=nouman030&bg_color=0d0d11&color=ffb7c5&line=dc143c&point=ff4500&area=true&area_color=dc143c&hide_border=false&custom_title=Contribution%20Pulse" alt="Activity Graph" width="96%" />
 </div>
 
-<br/>
+<img src="assets/katana-divider.svg" width="100%" alt="" />
 
-<!-- ==================== ANIMATED LAVA FOOTER (SVG) ==================== -->
+<!-- ══════════════════════════ FOOTER ══════════════════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d11,50:6b0515,100:dc143c&height=110&section=footer&text=Crafted%20with%20Precision%20%E2%80%A2%20Nouman%20Patel&fontSize=16&fontColor=ffb7c5&fontAlignY=72" width="100%" alt="Footer" />
+  <img src="assets/samurai-footer.svg" width="100%" alt="Crafted with precision — Nouman Patel" />
 </div>
